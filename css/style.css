@@ -1,0 +1,993 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Epilogue:ital,wght@0,100..900;1,100..900&family=PT+Sans:ital,wght@0,400;0,700;1,400;1,700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root{
+    --font-family: "Poppins", sans-serif;
+    --second-family: "PT Sans", sans-serif;
+    --primaryColor: #fc0;
+    --secondaryColor: #353535;
+    --bg-gradient:  linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+}
+
+ul,ol{
+    list-style: none;
+}
+
+h1,h2,h3,h4,h5,h6,ul,p,ol,span{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: var(--font-family);
+}
+
+.btn--primary{
+    font-weight: 500;
+    font-size: 16px;
+    line-    color: #fff;
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    border-radius: 12px;
+    background: var(--primaryColor);
+    padding: 10px 21px;
+}
+
+.btn--primary.btn--lg{
+    padding: 16px 45px;
+    font-size: 20px;
+}
+
+.btn--outline{
+    font-weight: 500;
+    font-size: 20px;
+    line-    color: var(--secondaryColor);
+    border: 1px solid #000;
+    border-radius: 20px;
+    padding: 16px 18px;
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.btn--outline.btn--lg{
+    font-size: 18px;
+    padding: 17px 43px;
+}
+
+
+
+
+
+
+
+
+
+/* -------------------------------------------------------------------------- */
+/*                                header stars                                */
+
+ #ashiqnavbar ul li a{
+    font-weight: 500;
+    font-size: 15px;
+    line-    color: var(--secondaryColor);
+    padding: 23px 23px 5px;
+    text-transform: uppercase;
+    border-bottom: 1px solid transparent;
+}
+
+#ashiqnavbar ul li:hover a{
+    border-color: var(--secondaryColor);
+}
+
+
+
+
+/* -------------------------------------------------------------------------- */
+
+/* -------------------------------------------------------------------------- */
+/*                                main section                                */
+
+      
+
+      
+        
+
+ 
+     #banner h5{
+         font-weight: 400;
+         font-size: 24px;
+         color: #353535;
+     }
+
+       #banner p{
+    font-weight: 400;
+    font-size: 20px;
+    line-    color: #353535;
+    margin-bottom: 45px;
+}
+
+    #banner h1{
+    font-family: var(--second-family);
+    font-weight: 700;
+    font-size: 64px;
+    color: #353535;
+    margin: 15px 0 25px;
+    }
+/* -------------------------------------------------------------------------- */
+
+/* -------------------------------------------------------------------------- */
+/*                                    third                                   */
+#aboutme{
+    background:  linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+    margin-bottom: 150px;
+}
+
+
+#aboutme h2{
+    font-family: var(--second-family);
+font-weight: 700;
+font-size: 50px;
+color: #353535;
+}
+
+
+
+#aboutme p{ 
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-color: #353535;
+ }
+
+ /* -------------------------------------------------------------------------- */
+ /*                                 box section                                */
+
+
+
+#pixel .box{
+border-radius: 20px;
+max-width: 350px;
+height: 367px;
+box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+background:#fff;
+margin-bottom: 165px;
+}
+#pixel .img-fluid{
+    margin-left:135px;
+    max-width: 78px;
+}
+
+#pixel .box h5{
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 22px;
+text-align: center;
+margin-left:10px;
+color: #353535;
+}
+#pixe .box p{
+font-weight: 400;
+font-size: 16px;
+text-align: center;
+color: #7a7a7a;
+margin-left:25px;
+
+}
+.project-complete{
+  display: flex;
+}
+
+
+
+
+
+
+ /* -------------------------------------------------------------------------- */
+
+ /* -------------------------------------------------------------------------- */
+ /*    
+ 
+    
+#branding {
+  padding: 80px 0;
+  background: linear-gradient(to right, #f8c21a, #ffe89c);
+  border-radius: 20px;
+}
+
+/* ----- Layout ----- */
+#branding {
+  padding: 80px 0;
+  background: linear-gradient(to right, #f8c21a, #ffe89c);
+  border-radius: 20px;
+}
+
+#branding .container {
+  max-width: 90%;
+ max-width: 1200px;
+  margin: auto;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.align-items-center {
+  align-items: center;
+}
+
+
+
+.design-card {
+  max-width: 350px;
+  
+  background: #fff;
+  border-radius: 20px;
+  padding: 20px;
+  transform: rotate(-15deg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0px 10px 30px rgba(0,0,0,0.15);
+}
+
+.design-card img {
+  max-width: 100%;
+  border-radius: 20px;
+}
+.tittle{ 
+    font-family: var(--second-family);
+font-weight: 700;
+font-size: 44px;
+color: #353535;
+}
+
+.desc{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 18px;
+line-color: #353535;
+margin-top: 20px;
+margin-bottom: 20px;
+}
+
+ /* -------------------------------------------------------------------------- */
+
+
+
+      /* -------------------------------------------------------------------------- */
+      /*                               what do i help                               */
+
+      .container-help {
+    max-width: 1204px;
+    
+    margin-top: 50px;
+}
+.project-seventy{
+ border-radius: 20px;
+max-width: 450px;
+
+ box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+background: #fff;
+margin-left: 50px;
+
+     }
+     .brand-box{
+      border-radius: 20px;
+max-width: 450px;
+
+box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+background: #fff;
+margin-left: 50px;
+
+     }
+
+     .wesight-box{
+
+      border-radius: 20px;
+       max-width: 450px;
+       
+       box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+       background: #fff;
+       margin-left: 50px;
+
+
+     }
+     .websight-text{
+     margin-left: 50px;
+
+
+     }
+       .websight-text h5{
+       font-family: var(--font-family);
+font-weight: 600;
+font-size: 18px;
+line-color: #353535;
+       }
+       .websight-text p{
+      font-family: var(--font-family);
+font-weight: 500;
+font-size: 12px;
+line-color: #353535;
+
+
+       }
+
+     .seventy-text h5{
+        font-family: var(--font-family);
+font-weight: 600;
+font-size: 18px;
+line-color: #353535;
+
+     }
+   .seventy-text p{
+   font-family: var(--font-family);
+font-weight: 500;
+font-size: 12px;
+line-color: #353535;
+
+
+   }
+
+     .brand-box{
+      border-radius: 20px;
+max-width: 450px;
+
+box-shadow: 0 4px 30px 0 rgba(0, 0, 0, 0.08);
+background: #fff;
+     }
+
+     .brand-text h5{
+      font-family: var(--font-family);
+font-weight: 600;
+font-size: 18px;
+line-color: #353535;
+
+
+
+     }
+
+     .brand-text p{
+       font-family: var(--font-family);
+font-weight: 500;
+font-size: 12px;
+line-color: #353535;
+
+     }
+
+     .help-products h1{
+       font-family: var(--second-family);
+font-weight: 700;
+font-size: 50px;
+text-align: right;
+color: #353535;
+
+     }
+
+
+
+.help-products p{
+     
+        font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-text-align: right;
+color: #353535;
+
+     }
+
+     .project-complete h2{
+        font-family: var(--second-family);
+font-weight: 700;
+font-size: 40px;
+
+color: #353535;
+
+     }
+
+      .project-complete p{
+
+          font-family: var(--font-family);
+font-weight: 500;
+font-size: 14px;
+line-color: #353535;
+
+      }
+
+       
+      /* -------------------------------------------------------------------------- */
+
+
+     /* -------------------------------------------------------------------------- */
+     /*                             my work experience                             */
+         #exp {
+    padding: 100px 0;
+}
+
+.timeline .designation {
+    border-right: 2px dashed #7a7a7a;
+    position: relative;
+    padding: 3px 0 117px;
+}
+
+
+.timeline .designation::before{
+    content: '';
+    width: 42px;
+        position: absolute;
+    border: 2px dashed #7a7a7a;
+    border-radius: 50%;
+    top: -21px;
+    right: -21px;
+    background-color: #fff;
+    height: 42px;
+    
+}
+
+.timeline .designation::after{
+  height: 20px;
+    content: '';
+    width: 20px;
+        border-radius: 50%;
+    position: absolute;
+    top: -10px;
+    right: -10px;
+}
+
+
+.timeline.green .designation::after{
+    background-color: #52ab70;
+}
+.timeline.red .designation::after{
+    background-color: #f17676;
+}
+.timeline.yellow .designation::after{
+    background-color: #ffd233;
+}
+
+.timeline .role h4,
+.timeline .designation h4 {
+    font-weight: 600;
+    font-size: 24px;
+    line-    color: #353535;
+}
+.timeline .role p,
+.timeline .designation p {
+    font-weight: 500;
+    font-size: 18px;
+    line-    color: #7a7a7a;
+}
+
+
+.timeline .role p {
+    font-weight: 400;
+    line-}
+
+     
+     /* -------------------------------------------------------------------------- */
+     
+     /* -------------------------------------------------------------------------- */
+     /*                               my expert area                               */
+      
+   .section-title {
+  font-family: var(--second-family);
+font-weight: 700;
+font-size: 50px;
+color: #353535;
+   }
+
+
+    .exp-text {
+      font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-color: #7a7a7a;
+    }
+
+    .download-btn {
+   border-radius: 12px;
+width: 180px;
+height: 49px;
+background: #fc0;
+}
+
+
+
+.skills-box{
+
+
+
+
+}
+
+#skolls{
+  border: 1px solid #000;
+border-radius: 20px;
+width: 174px;
+height: 63px;
+}
+
+#educa{
+font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+line-margin-left:50px;
+border-style:none;
+
+
+
+}
+
+
+
+.bar-figma {
+
+border-radius: 50px;
+max-width: 380px;
+background: #d9d9d9;
+height: 5px;
+}
+
+.fill-orange{
+ border-radius: 50px;
+max-width: 342px;
+background: #f16500;
+
+height:5px;
+}
+.bar-photo{
+
+border-radius: 50px;
+max-width: 380px;
+background:  #d9d9d9;
+height:5px;;
+
+}
+
+.fill-whale{
+
+  border-radius: 50px;
+max-width: 315px;
+background: #03249b;
+
+height:5px;}
+
+.bar-xd{
+  border-radius: 50px;
+max-width: 380px;
+background: #d9d9d9;
+
+height:5px;}
+
+.fill-purple{
+ border-radius: 50px;
+max-width: 330px;
+background: #700d60;
+
+height:5px;} 
+
+.bar-illu{
+  border-radius: 50px;
+max-width: 380px;
+background: #d9d9d9;
+
+height:5px;
+}
+
+.fill-sky{
+ border-radius: 50px;
+max-width: 280px;
+background: #234bda;
+
+height:5px;}
+
+
+     /* -------------------------------------------------------------------------- */
+
+
+
+
+
+
+ /* -------------------------------------------------------------------------- */
+ /*                               service section                              */
+  .services-container {
+display: flex;
+justify-content: center;
+gap: 40px;
+flex-wrap: wrap;
+}
+
+
+  .services-section {
+padding: 60px 0;
+text-align: center;
+background: #fff4d1;
+}
+
+.service-box {
+border: 0.10px solid #353535;
+border-radius: 12px;
+max-width: 350px;
+
+background: white;
+padding: 30px;
+box-sizing: border-box;
+transition: .3s;
+}
+
+  .uxdesign-box {
+border: 0.10px solid #353535;
+border-radius: 12px;
+max-width: 350px;
+
+padding: 30px;
+box-sizing: border-box;
+transition: .3s;
+box-shadow: 0 4px 10px 0 rgba(0, 0, 0, 0.06);
+background: linear-gradient(151deg, #fc0 0%, #ffe476 98.84%);
+}
+
+.services-section h2{
+
+
+font-weight: 700;
+font-size: 50px;
+text-align: center;
+color: #353535;
+
+}
+
+.services-section p{
+
+font-weight: 400;
+font-size: 18px;
+line-text-align: center;
+color: #7a7a7a;
+
+}
+
+.service-box h2{
+
+font-weight: 600;
+font-size: 24px;
+line-text-align: center;
+color: #353535;
+
+}
+
+.service-box p{
+
+font-weight: 400;
+font-size: 15px;
+line-text-align: center;
+color: #7a7a7a;
+
+}
+.uxdesign-box h2{
+font-weight: 600;
+font-size: 24px;
+line-text-align: center;
+color: #353535;
+
+
+}
+.uxdesign-box p{
+   font-weight: 400;
+font-size: 15px;
+line-text-align: center;
+color: #7a7a7a;
+
+    }
+
+ /* -------------------------------------------------------------------------- */
+
+
+ /* -------------------------------------------------------------------------- */
+ /*                          valuable feedback section                         */
+
+ .feedback-section h2{
+
+font-weight: 700;
+font-size: 50px;
+line-color: #353535;
+
+ }
+
+   .feedback-section p{
+    font-family: var(--font-family);
+font-weight: 400;
+font-size: 18px;
+line-height: 180%;
+color: #7a7a7a;
+   }
+ /* -------------------------------------------------------------------------- */  
+
+
+     /* -------------------------------------------------------------------------- */
+     /*                               albert walkers                               */
+       .image-wrapper {
+    width: 320px;
+    height: 320px;
+    background: #f6c437; /* yellow circle */
+    border-radius: 50%;
+    margin: 0 auto;
+    position: relative;
+}
+
+.image-wrapper img {
+    width: 80%;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.message {
+    font-size: 16px;
+    color: #555;
+    line-height: 1.7;
+}
+
+.name {
+    margin-top: 20px;
+    font-weight: bold;
+    color: #000;
+}
+
+.role {
+    font-size: 14px;
+    color: #777;
+}
+
+     /* -------------------------------------------------------------------------- */
+
+
+
+ /* -------------------------------------------------------------------------- */
+ /*                                blog section                                */
+
+   #blog{
+    padding-bottom: 100px;
+}
+#blog h2{
+    font-family: var(--second-family);
+font-weight: 700;
+font-size: 50px;
+text-align: right;
+color: #353535;
+padding-bottom: 90px;
+}
+#blog p{
+font-weight: 400;
+font-size: 14px;
+line-color: #7a7a7a;
+padding-bottom: 10px;
+}
+#blog b{
+font-weight: 500;
+font-size: 14px;
+line-color: #353535;
+padding-bottom: 10px;
+}
+#blog h6{
+    font-family: var(--font-family);
+font-weight: 600;
+font-size: 18px;
+line-color: #353535;
+padding-bottom: 50px;
+}
+#blog a{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 18px;
+line-color: #353535;
+}
+   
+
+
+   
+
+
+
+
+
+/* -------------------------------------------------------------------------- */
+/*                             newsletter section                             */
+    #news {
+    margin-bottom: 100px;
+}
+.latter {
+    border-radius: 30px;
+
+background:  linear-gradient(130deg, #fc0 0%, #fff5cb 100%);
+padding: 80px 50px 80px 70px;
+}
+
+.latter h4{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 20px;
+line-height: 200%;
+
+color: #353535;
+}
+.latter h2{
+font-family: var(--font-family);
+font-weight: 600;
+font-size: 36px;
+line-height: 200%;
+color: #353535;
+}
+.latter p{
+font-family: var(--font-family);
+font-weight: 400;
+font-size: 18px;
+line-height: 200%;
+color: #353535;
+}
+
+
+
+.newsletter-form {
+    background: white;
+    padding: 5px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.email-input {
+    border: none;
+    padding: 15px;
+    font-size: 16px;
+}
+
+.email-input:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+.send-btn {
+    background: #FF6B6B;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.send-btn:hover {
+    opacity: 0.9;
+}
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* -------------------------------------------------------------------------- */
+
+/* -------------------------------------------------------------------------- */
+/*                               footer section                               */
+    
+
+.footer-section{
+  padding: 50px 0;
+background: #575757;
+  }
+
+
+     .footer-middle-text h2{
+        
+        font-family: var(--font-family);
+font-weight: 700;
+font-size: 36px;
+line-color: #fff;
+     }
+ 
+
+      .footer-middle-text p{
+
+       font-family: var(--font-family);
+font-weight: 400;
+font-size: 16px;
+line-text-align: justify;
+color: #bbb9b9;
+
+
+      }
+
+        .label-email{
+        font-family: var(--font-family);
+font-weight: 400;
+font-size: 18px;
+line-text-align: justify;
+color: #bbb9b9;
+        }
+
+
+
+        .info-email p{
+        font-family: var(--font-family);
+font-weight: 500;
+font-size: 20px;
+line-color: #fff;
+
+        }
+
+.talk-btn{
+border-radius: 16px;
+max-width: 174px;
+height: 63px;
+background: #fc0;
+          }
+
+
+          .info-number{
+            font-family: var(--font-family);
+font-weight: 500;
+font-size: 20px;
+line-color: #fff;
+
+
+          }
+
+
+          .label-follow{
+            font-family: var(--font-family);
+font-weight: 400;
+font-size: 18px;
+line-text-align: justify;
+color: #fff;
+
+
+
+          }
+
+
+
+
+
+
+
+
+
+@media( max-width:575px ){
+  .latter {
+    padding: 24px;
+}
+
+#blog a {
+    display: block;}
+
+  #blog .img-fluid {
+    width: 100%;
+}
+}
+
+/* -------------------------------------------------------------------------- */
+
+
+
